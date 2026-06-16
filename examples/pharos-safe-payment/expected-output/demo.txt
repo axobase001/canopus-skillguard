@@ -1,0 +1,6 @@
+ObjectiveContract created: pharos_safe_payment
+AcceptanceMatrix passed: true
+EvidencePack created: .runs/demo/evidence-pack.json
+Evidence hash: sha256:<deterministic-run-hash>
+Final Verdict: PASS
+All blocking checks passed and evidence pack is complete.

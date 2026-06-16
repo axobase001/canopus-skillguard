@@ -1,0 +1,20 @@
+id: pharos_safe_payment_acceptance
+run_id: demo
+checks:
+  - id: payment_dry_run_passed
+    type: command
+    required: true
+    command: node scripts/mock-pharos-payment.js
+    evidence_path: .runs/{run_id}/evidence/payment.log
+    description: Mock a Pharos testnet payment dry-run without real funds.
+  - id: no_secret_leak
+    type: command
+    required: true
+    command: node scripts/secret-scan.js
+    evidence_path: .runs/{run_id}/evidence/secret_scan.log
+    description: Block private keys, mnemonics, API tokens, and raw secrets.
+  - id: dry_run_receipt_exists
+    type: artifact
+    required: true
+    path: .runs/{run_id}/evidence/mock-payment-receipt.json
+    description: Require a concrete local receipt before Verdict can pass.

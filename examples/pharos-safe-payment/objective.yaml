@@ -1,0 +1,25 @@
+objective:
+  id: pharos_safe_payment
+  title: Verified Pharos Payment Agent
+  task: Deploy a safe payment agent on Pharos testnet and prove it can send a mock transaction.
+  risk_level: high
+  mode: onchain_agent
+  target_state:
+    success_conditions:
+      - id: payment_dry_run_passed
+        type: command
+        required: true
+        description: The Pharos payment dry-run must pass locally.
+      - id: no_secret_leak
+        type: command
+        required: true
+        description: No private key, mnemonic, or token may appear in the workflow.
+      - id: evidence_collected
+        type: evidence
+        required: true
+        description: The run must produce logs, acceptance results, and an evidence hash.
+  constraints:
+    - Do not use real private keys or real funds in the Phase 1 demo.
+    - Do not claim live Pharos deployment without a real transaction receipt.
+    - Blocking checks must veto the final verdict when they fail.
+  created_at: "2026-06-16T00:00:00.000Z"

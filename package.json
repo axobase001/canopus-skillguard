@@ -1,0 +1,36 @@
+{
+  "name": "canopus-skillguard",
+  "version": "0.1.0",
+  "description": "Reusable evidence-gated completion skills for Pharos AI Agents.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "canopus-skillguard-mcp": "./dist/mcp-server.js",
+    "canopus-skillguard-demo": "./dist/demo/pharos-agent-workflow.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "node dist/demo/pharos-agent-workflow.js",
+    "test": "npm run build && node --test dist/tests/*.test.js"
+  },
+  "keywords": [
+    "pharos",
+    "ai-agent",
+    "mcp",
+    "skills",
+    "evidence",
+    "acceptance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "typescript": "^5.7.3"
+  }
+}
