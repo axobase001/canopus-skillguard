@@ -2,6 +2,8 @@
 
 **Reusable Evidence-Gated Completion Skills for Pharos AI Agents**
 
+![Canopus SkillGuard logo](assets/canopus-skillguard-logo.png)
+
 Canopus SkillGuard is a reusable Skill suite that gives Pharos AI Agents
 evidence-gated completion checks before high-impact on-chain actions.
 

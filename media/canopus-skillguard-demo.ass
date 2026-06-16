@@ -1,0 +1,30 @@
+[Script Info]
+Title: Canopus SkillGuard Demo
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title, Arial, 86, &H00111111, &H000000FF, &H00F3EFE4, &H00000000, -1, 0, 0, 0, 100, 100, 0, 0, 1, 0, 0, 2, 90, 90, 420, 1
+Style: Sub, Arial, 44, &H00202020, &H000000FF, &H00F3EFE4, &H00000000, 0, 0, 0, 0, 100, 100, 0, 0, 1, 0, 0, 2, 150, 150, 320, 1
+Style: Code, Consolas, 42, &H00F3EFE4, &H000000FF, &H00111111, &H00111111, 0, 0, 0, 0, 100, 100, 0, 0, 3, 18, 0, 7, 230, 230, 620, 1
+Style: Footer, Arial, 34, &H005A5A5A, &H000000FF, &H00F3EFE4, &H00000000, 0, 0, 0, 0, 100, 100, 0, 0, 1, 0, 0, 2, 150, 150, 80, 1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:08.00,Title,,0,0,0,,Canopus SkillGuard
+Dialogue: 0,0:00:02.00,0:00:08.00,Sub,,0,0,0,,Reusable evidence-gated completion Skills for Pharos AI Agents
+Dialogue: 0,0:00:08.00,0:00:16.00,Title,,0,0,0,,The Problem
+Dialogue: 0,0:00:09.00,0:00:16.00,Sub,,0,0,0,,On-chain Agents can pay, deploy, and transact. Self-claimed completion is not enough.
+Dialogue: 0,0:00:16.00,0:00:25.00,Title,,0,0,0,,The Skill Cascade
+Dialogue: 0,0:00:17.00,0:00:25.00,Sub,,0,0,0,,ObjectiveContract -> AcceptanceMatrix -> EvidencePack -> Verdict
+Dialogue: 0,0:00:25.00,0:00:39.00,Code,,0,0,0,,$ npm run demo\N\NObjectiveContract created: pharos_safe_payment\NAcceptanceMatrix passed: true\NEvidencePack created: .runs/demo/evidence-pack.json
+Dialogue: 0,0:00:39.00,0:00:51.00,Code,,0,0,0,,Evidence hash: sha256:c14461496d5447a5574f6b7e5edea532788e79f581dcd6fb95d7261cc0a84fe4\NFinal Verdict: PASS\NAll blocking checks passed and evidence pack is complete.
+Dialogue: 0,0:00:51.00,0:01:01.00,Title,,0,0,0,,Pharos Alignment
+Dialogue: 0,0:00:52.00,0:01:01.00,Sub,,0,0,0,,Before an Agent spends, deploys, or transacts, it must prove completion with evidence.
+Dialogue: 0,0:01:01.00,0:01:12.00,Title,,0,0,0,,Phase 1 Boundary
+Dialogue: 0,0:01:02.00,0:01:12.00,Sub,,0,0,0,,This demo is a mock Pharos dry-run. No real private keys. No real funds. Phase 2 can anchor the evidence hash on Pharos.
+Dialogue: 0,0:00:00.00,0:01:12.00,Footer,,0,0,0,,github.com/axobase001/canopus-skillguard
